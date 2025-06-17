@@ -1,7 +1,7 @@
 # AroPaws System Architecture
 
 ## High-Level Architecture
-AroPaws follows a modern, scalable architecture optimized for the Indian market's requirements [22]. The system utilizes Supabase as the backend-as-a-service platform, providing PostgreSQL database, authentication, real-time features, and file storage [11].
+AroPaws follows a modern, scalable architecture optimized for the Indian market's requirements. The system utilizes Supabase as the backend-as-a-service platform, providing PostgreSQL database, authentication, real-time features, and file storage.
 
 ## Core Components
 
