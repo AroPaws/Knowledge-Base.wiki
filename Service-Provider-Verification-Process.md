@@ -1,7 +1,7 @@
 # Service Provider Verification Process
 
 ## Verification Workflow Overview
-The service provider verification process ensures platform quality and user safety through comprehensive background checks and document validation [16]. This multi-step process typically takes 2-3 business days from application submission to approval [22].
+The service provider verification process ensures platform quality and user safety through comprehensive background checks and document validation. This multi-step process typically takes 2-3 business days from application submission to approval.
 
 ### Stage 1: Document Collection & Review
 **Required Documents:**
