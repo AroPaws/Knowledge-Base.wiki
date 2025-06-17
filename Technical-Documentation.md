@@ -1,6 +1,6 @@
 # Technical Documentation Hub
 
-Comprehensive technical documentation for AroPaws platform development, deployment, and maintenance [11]. This section covers architecture, APIs, database design, and deployment procedures [14].
+Comprehensive technical documentation for AroPaws platform development, deployment, and maintenance. This section covers architecture, APIs, database design, and deployment procedures.
 
 ## Architecture Overview
 - [System Architecture](architecture/system-overview.md)
