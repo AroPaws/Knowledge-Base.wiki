@@ -1,6 +1,6 @@
 # Business Operations Hub
 
-Documentation for AroPaws business processes, policies, and operational procedures [10]. This section covers day-to-day operations, customer support, and business development activities.
+Documentation for AroPaws business processes, policies, and operational procedures. This section covers day-to-day operations, customer support, and business development activities.
 
 ## Operations Management
 - [Daily Operations Checklist](operations/daily-checklist.md)
